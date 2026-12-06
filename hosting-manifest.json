@@ -1496,6 +1496,11 @@
       "sha256": "2540d5078c90de5788ac0f6bed61d390d2a6475fc38fb4ed1f3a990b89379b7a"
     },
     {
+      "path": "hero-news-157.css",
+      "bytes": 1147,
+      "sha256": "818be2517237195b2425a3ebeabc854b092373ac176b31a9e9f50956f00ada3a"
+    },
+    {
       "path": "hero-polish-90.css",
       "bytes": 8437,
       "sha256": "c21e65d4a28fb7ed6fc23f2e46c93cc06ea02f4ef6f66d6d8b3885a81b7b1e28"
@@ -1517,8 +1522,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 95664,
-      "sha256": "9ac723d5fe37d4e7fcd37ca6b9bf51c49cae6680151f777923ea0bd6ab6ae954"
+      "bytes": 96049,
+      "sha256": "47a8b1dfae6a5059deefd3db84c9cf1403dd2360f06b4d47fa74fb933dbb9ddd"
     },
     {
       "path": "interaction-74.css",
@@ -1862,13 +1867,13 @@
     },
     {
       "path": "studio/studio.html",
-      "bytes": 8447,
-      "sha256": "e5e059e03cec6d79b327d707b84cea1e8786e6272755c3e12cf5337cb6176872"
+      "bytes": 8455,
+      "sha256": "2cd7f17b0718a3fdf7331d24e5677836e1fc18f7860e1588a6521a0f3700eda9"
     },
     {
       "path": "studio/studio.js",
-      "bytes": 56573,
-      "sha256": "7b81565a1dfe6003f16068dc59f5b258663c0253e98b3546c46ab707075d55e9"
+      "bytes": 56581,
+      "sha256": "55e92f0d4090b6c3d75843e546fbbfc252a0d6ddca2531772cbdbe1a8dd54208"
     },
     {
       "path": "studio/vendor/three/LICENSE",
