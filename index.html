@@ -172,6 +172,33 @@
   <link rel="stylesheet" href="texturing.css?v=134">
   <link rel="stylesheet" href="section-folds.css?v=153">
   <link rel="stylesheet" href="hero-news-157.css?v=157">
+  <style>
+    #top .title-project { position: relative; }
+    #top .title-project .venue {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      display: inline-grid;
+      margin-left: .56em;
+      padding-left: .51em;
+      border-left: 1px solid #d9c18aca;
+      color: #f1d494;
+      font: 870 .475em/.94 SupraSans, sans-serif;
+      letter-spacing: .02em;
+      white-space: nowrap;
+    }
+    #top .title-project .venue b { font-weight: inherit; }
+    #top .title-project .venue span {
+      font-weight: inherit;
+      font-size: .76em;
+      letter-spacing: .13em;
+      color: inherit;
+      text-align: center;
+    }
+    @media (min-width: 960px) and (max-width: 1149px) {
+      #top .title-project { font-size: 6.05vw; }
+    }
+  </style>
   <script defer src="asset-hosting.js?v=120"></script>
 <script defer src="asset-binaries.js?v=120"></script>
 <script defer src="asset-loader.js?v=120"></script>
@@ -210,7 +237,7 @@
       <div class="hero-vault" aria-hidden="true"><div class="vault-light"></div><div class="vault-horizon"></div></div>
       <div class="hero-content">
         <div class="hero-intro">
-        <h1 id="paper-title" class="reveal supra-title" aria-label="SUPRA-Tex: 3D Generation with Super-Aligned Texture"><span class="title-project">SUPRA-Tex</span><span class="title-research"><span>3D Generation with </span><span>Super-Aligned Texture</span></span></h1>
+        <h1 id="paper-title" class="reveal supra-title" aria-label="SUPRA-Tex: 3D Generation with Super-Aligned Texture, ICLR 2027"><span class="title-project">SUPRA-Tex<span class="venue"><b>ICLR</b> <span>2027</span></span></span><span class="title-research"><span>3D Generation with </span><span>Super-Aligned Texture</span></span></h1>
         <p class="hero-description reveal"><strong class="hero-promise">Built entirely on<br> open-source data.</strong></p>
         </div>
     <section id="paper" class="hero-paper" aria-labelledby="paper-resources-title" tabindex="-1">
