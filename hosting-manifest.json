@@ -1312,8 +1312,8 @@
     },
     {
       "path": "citation.bib",
-      "bytes": 366,
-      "sha256": "e7b8a12562fafd137d3d8eb477896ad873d6849c2ab3f9b8596b285410543b2e"
+      "bytes": 412,
+      "sha256": "d3856dac7d1f3c5dbbb6106b971ea70bf5245ed225d67fabbb68aaa61a2f7439"
     },
     {
       "path": "citation.css",
@@ -1522,8 +1522,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 97324,
-      "sha256": "6af4a7a3cf7a94e03b00b2d60875b0a096189cd8abcffa59f4912aef596f83d2"
+      "bytes": 98102,
+      "sha256": "31cc6ef87264df2e1de93e9baa36e50beaddd8e14847ac806ae1efc941699a45"
     },
     {
       "path": "interaction-74.css",
@@ -1537,8 +1537,8 @@
     },
     {
       "path": "llms.txt",
-      "bytes": 2149,
-      "sha256": "f2fd7bdcb8d1283ad4946c44e17eca642496bf78912750da35f2ee7d05712959"
+      "bytes": 2178,
+      "sha256": "49032e1179b1731019a18906211d435b0e184a79818901e6b6ae2162694317ec"
     },
     {
       "path": "materials-rail.js",
@@ -1582,13 +1582,13 @@
     },
     {
       "path": "paper.html",
-      "bytes": 16091,
-      "sha256": "3a7f89daaa026900bc1dddbe68c358c26d853ce4705aa86fb6fab946c859b857"
+      "bytes": 16476,
+      "sha256": "a769d1ab77412f73f575412b77d94fd759c8be73bde6c252ae51e243d43683ee"
     },
     {
       "path": "paper.md",
-      "bytes": 5438,
-      "sha256": "7665250857fc88392327af703c854d75d0faabb172122fb3ca0992a210f2a31f"
+      "bytes": 5567,
+      "sha256": "b417f4fcc138f22ea5c662fec834f84ffca9472d6adfa1946cf90fc50d6b2689"
     },
     {
       "path": "preference.css",

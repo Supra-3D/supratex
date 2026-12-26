@@ -2,7 +2,7 @@
 
 > SUPRA-Tex: 3D Generation with Super-Aligned Texture. A research project on reference-aligned 3D texture generation and relightable PBR materials for image-to-3D assets and existing meshes.
 
-Chen Yang, Jiemin Fang, Fanpeng Meng, Zihao Huang, Jichen Pang, Guanjun Wu, Zhikuan Bao and Qi Tian. arXiv:2610.22352, submitted 15 October 2026.
+Chen Yang, Jiemin Fang, Fanpeng Meng, Zihao Huang, Jichen Pang, Guanjun Wu, Zhikuan Bao and Qi Tian. Accepted to ICLR 2027. arXiv:2610.22352, submitted 15 October 2026.
 
 SUPRA-Tex separates reference-view material estimation, surface alignment and observation-guided 3D completion. An Interleaved Flow Transformer preserves fixed observation latents while completing unseen regions. Alignment here means correspondence between an input image and a textured 3D surface. The geometry frontend is a separate component.
 
@@ -11,7 +11,7 @@ SUPRA-Tex separates reference-view material estimation, surface alignment and ob
 - [Paper on arXiv](https://arxiv.org/abs/2610.22352): Original preprint, author list and publication history.
 - [Paper overview](https://supra-3d.github.io/supratex/paper.html): Static HTML with the abstract, method, task definitions, evaluation scope and citation.
 - [Paper overview in Markdown](https://supra-3d.github.io/supratex/paper.md): Text equivalent of the HTML overview.
-- [BibTeX](https://supra-3d.github.io/supratex/citation.bib): Citation for this preprint.
+- [BibTeX](https://supra-3d.github.io/supratex/citation.bib): Citation for the ICLR 2027 paper.
 
 ## Implementation and demonstrations
 

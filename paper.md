@@ -4,6 +4,8 @@ Chen Yang, Jiemin Fang, Fanpeng Meng, Zihao Huang, Jichen Pang, Guanjun Wu, Zhik
 
 Huawei Inc.; Shanghai Jiao Tong University; Huazhong University of Science and Technology.
 
+Accepted to the International Conference on Learning Representations (ICLR) 2027.
+
 Preprint: arXiv:2610.22352, submitted 15 October 2026.
 
 [Interactive project](https://supra-3d.github.io/supratex/) | [Paper](https://arxiv.org/abs/2610.22352) | [HTML overview](https://supra-3d.github.io/supratex/paper.html)
@@ -58,12 +60,12 @@ Code and model components have separate license terms; see the repository and mo
 ## Citation
 
 ```bibtex
-@article{yang2026supratex,
-  title   = {{SUPRA-Tex}: 3D Generation with Super-Aligned Texture},
-  author  = {Yang, Chen and Fang, Jiemin and Meng, Fanpeng and Huang, Zihao
-             and Pang, Jichen and Wu, Guanjun and Bao, Zhikuan and Tian, Qi},
-  journal = {arXiv preprint arXiv:2610.22352},
-  year    = {2026},
-  url     = {https://arxiv.org/abs/2610.22352}
+@inproceedings{yang2026supratex,
+  title     = {{SUPRA-Tex}: 3D Generation with Super-Aligned Texture},
+  author    = {Yang, Chen and Fang, Jiemin and Meng, Fanpeng and Huang, Zihao
+               and Pang, Jichen and Wu, Guanjun and Bao, Zhikuan and Tian, Qi},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  url       = {https://arxiv.org/abs/2610.22352}
 }
 ```
